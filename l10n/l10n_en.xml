@@ -107,7 +107,7 @@
         <text name="revamp_setting_distributionCostFactor"           text="Distribution costs"/>
         <text name="revamp_setting_distributionCostFactor_tooltip"   text="Defines how expensive distributing goods between production points is. At 0 % delivery is free, at 200 % every delivery costs twice as much."/>
         <text name="revamp_setting_storageActive"                    text="Storage extension"/>
-        <text name="revamp_setting_storageActive_tooltip"            text="Turns the “Store” output mode and the manual unloading as pallets or bales on or off. When off, stored goods behave like “Keep”, the setting itself is kept."/>
+        <text name="revamp_setting_storageActive_tooltip"            text="Turns the “Keep” output mode and the manual unloading as pallets or bales on or off. When off, stored goods behave like “Storing”, the setting itself is kept."/>
         <text name="revamp_setting_buyingActive"                     text="Buy ingredients"/>
         <text name="revamp_setting_buyingActive_tooltip"             text="Allows buying ingredients directly at the production point."/>
         <text name="revamp_setting_sellingActive"                    text="Sell products"/>

@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- Brazilian Portuguese translation by Edgar Bovi -->
+<l10n>
+    <texts>
+        <text name="revamp_ui_production_buildingCostsPerMonth"  text="Custos do prédio"/>
+        <text name="revamp_ui_production_mixGroup"               text="Grupo de mistura %d"/>
+        <text name="revamp_ui_production_converterGroup"         text="Ingredientes alternativos"/>
+        <text name="revamp_ui_production_booster"                text="Potencializador"/>
+        <text name="revamp_ui_production_masterBooster"          text="Potencializador mestre"/>
+        <text name="revamp_ui_production_boostFactorCurrent"     text="atual: x%s"/>
+        <text name="revamp_ui_production_totalBoost"             text="Potencialização total"/>
+        <text name="revamp_ui_production_sharedStorage"          text="Armazenamento compartilhado"/>
+        <text name="revamp_ui_production_weatherFactor"          text="Fator climático"/>
+        <text name="revamp_ui_production_modeSun"                text="Depende da luz do sol"/>
+        <text name="revamp_ui_production_modeNight"              text="Depende da luz da lua"/>
+        <text name="revamp_ui_production_modeRain"               text="Depende da precipitação"/>
+        <text name="revamp_ui_production_modeWind"               text="Depende do vento"/>
+        <text name="revamp_ui_production_modeTemp"               text="Depende do calor"/>
+        <text name="revamp_ui_production_modeTempNegative"       text="Depende do frio"/>
+        <text name="revamp_ui_production_modeHours"              text="Horário de funcionamento: %s"/>
+        <text name="revamp_ui_production_modeSeasons"            text="Estações: %s"/>
+        <text name="revamp_ui_production_modeMonths"             text="Meses: %s"/>
+        <text name="revamp_ui_production_modeLimitBoosters"      text="Só o potencializador mais forte"/>
+        <text name="revamp_ui_production_statusOutsideOfHours"   text="Fora do horário de funcionamento"/>
+        <text name="revamp_ui_production_statusOutsideOfSeasons" text="Estação errada"/>
+        <text name="revamp_ui_production_statusOutsideOfMonths"  text="Mês errado"/>
+        <text name="revamp_ui_production_statusNoWeather"        text="Clima insuficiente"/>
+        <text name="revamp_ui_season_spring"                     text="Primavera"/>
+        <text name="revamp_ui_season_summer"                     text="Verão"/>
+        <text name="revamp_ui_season_autumn"                     text="Outono"/>
+        <text name="revamp_ui_season_winter"                     text="Inverno"/>
+        <text name="revamp_ui_production_outputModeStore"        text="Manter"/>
+        <text name="revamp_ui_production_outputModeManual"       text="Gerar"/>
+        <text name="revamp_manageDialogTitle"                    text="Gerenciar"/>
+        <text name="revamp_manageSectionBoth"                    text="Entrada e saída"/>
+        <text name="revamp_manageButton"                         text="Gerenciar"/>
+        <text name="revamp_chooseSpawnOptionsText"               text="Escolha:"/>
+        <text name="revamp_storageOpenProduction"                text="Abrir menu de produção."/>
+        <text name="revamp_storageEmpty"                         text="O armazém está vazio."/>
+        <text name="revamp_storageButtonSpawn"                   text="Retirar produtos"/>
+        <text name="revamp_menuButtonOverflow"                   text="Production Revamp: Mais botões registrados no menu de produção do que o espaço disponível. O último botão não será exibido."/>
+        <text name="revamp_fillTypePalletsMissing"               text="Production Revamp: Outro mod está impedindo a geração de paletes. O arquivo log.txt informa qual é o mod."/>
+        <text name="revamp_storageMax"                           text="Máx."/>
+        <text name="revamp_storageNone"                          text="Nenhum"/>
+        <text name="revamp_storageAll"                           text="Todos"/>
+        <text name="revamp_storageWoodLog"                       text="Tora de madeira %d m"/>
+        <text name="revamp_buyButton"                            text="Comprar"/>
+        <text name="revamp_sellButton"                           text="Vender"/>
+        <text name="revamp_descBuy"                              text="Compre produtos do revendedor com entrega. Obs.: o revendedor cobra mais ao entregar."/>
+        <text name="revamp_descSell"                             text="Venda produtos a um comerciante. Obs.: o comerciante paga menos ao buscar os produtos."/>
+        <text name="revamp_buyMax"                               text="máximo"/>
+        <text name="revamp_manageViewProductions"                text="Linhas de produção"/>
+        <text name="revamp_manageViewFillTypes"                  text="Produtos"/>
+        <text name="revamp_manageSectionProductions"             text="Linhas de produção"/>
+        <text name="revamp_changeMixMode"                        text="Alterar escolha de ingrediente"/>
+        <text name="revamp_changeBoostMode"                      text="Alterar escolha de potencializador"/>
+        <text name="revamp_mixModeLabel"                         text="Ingrediente"/>
+        <text name="revamp_boostModeLabel"                       text="Potencializador"/>
+        <text name="revamp_mixMode_ASC"                          text="Primeiro na receita"/>
+        <text name="revamp_mixMode_DESC"                         text="Último na receita"/>
+        <text name="revamp_mixMode_MOST"                         text="Maior quantidade"/>
+        <text name="revamp_mixMode_LEAST"                        text="Menor quantidade"/>
+        <text name="revamp_boostMode_ASC"                        text="Primeiro na receita"/>
+        <text name="revamp_boostMode_DESC"                       text="Último na receita"/>
+        <text name="revamp_boostMode_MOST"                       text="Potencializador mais forte"/>
+        <text name="revamp_boostMode_LEAST"                      text="Potencializador mais fraco"/>
+        <text name="revamp_manageViewDistribution"               text="Distribuição"/>
+        <text name="revamp_manageSharedStorageHint"              text="Estes produtos compartilham uma capacidade de %s."/>
+        <text name="revamp_changeDistributionLevel"              text="Alterar nível de distribuição"/>
+        <text name="revamp_changeDistributionLimit"              text="Alterar limite"/>
+        <text name="revamp_distributionLevel_PRIMARY"            text="Primário"/>
+        <text name="revamp_distributionLevel_SECONDARY"          text="Secundário"/>
+        <text name="revamp_distributionLevel_REST"               text="Restante"/>
+        <text name="revamp_distributionLevel_NEVER"              text="Nunca"/>
+        <text name="revamp_distributionNoLimit"                  text="Sem limite"/>
+        <text name="revamp_distributionLimitValue"               text="máx. %s"/>
+        <text name="revamp_distributionLimitFull"                text="Cheio"/>
+        <text name="revamp_distributionCostsPerHour"             text="%s / h"/>
+        <text name="revamp_distributionNoTargets"                text="Nenhum consumidor disponível"/>
+        <text name="revamp_distributionTargetCapacity"           text="Capacidade de armazenamento: %s"/>
+        <text name="revamp_descDistributionLimit"                text="Até qual nível de estoque este destino deve ser abastecido?"/>
+        <text name="finance_productionDeliveryCosts"             text="Custos de entrega"/>
+
+        <text name="revamp_transferAnimals"           text="Transferir animais"/>
+        <text name="revamp_animalDeliveryTitle"       text="Entregar animais à produção"/>
+        <text name="revamp_animalDeliveryDescription" text="O valor de um animal depende do tipo, da idade e da saúde."/>
+        <text name="revamp_animalAmountPerAnimal"     text="Quantidade por animal"/>
+        <text name="revamp_animalAmountTotal"         text="Quantidade total"/>
+        <text name="revamp_animalCountSingular"       text="%d animal"/>
+        <text name="revamp_animalCount"               text="%d animais"/>
+        <text name="revamp_animalAgeError"            text="Os animais precisam ter entre %s e %s meses."/>
+        <text name="revamp_animalAgeErrorFrom"        text="Os animais precisam ter pelo menos %s meses."/>
+        <text name="revamp_animalHealthError"         text="Os animais precisam ter saúde entre %s %% e %s %%."/>
+        <text name="revamp_animalNotValid"            text="Este tipo de animal não é aceito aqui."/>
+        <text name="revamp_animalNotValidForTrigger"  text="Este tipo de animal não é aceito neste ponto."/>
+        <text name="revamp_animalNoSpace"             text="O armazém desta produção está cheio."/>
+        <text name="revamp_animalAgeFrom"             text="a partir de %s"/>
+        <text name="revamp_manageViewAnimals"         text="Animais"/>
+        <text name="revamp_manageSectionAnimals"      text="Animais aceitos"/>
+
+        <text name="revamp_settings_title"                           text="Production Revamp"/>
+        <text name="revamp_setting_distributionActive"               text="Distribuição"/>
+        <text name="revamp_setting_distributionActive_tooltip"       text="Ativa ou desativa a distribuição entre pontos de produção. Desligada, o jogo distribui sozinho; os destinos configurados são mantidos."/>
+        <text name="revamp_setting_distributionMode"                 text="Divisão da distribuição"/>
+        <text name="revamp_setting_distributionMode_tooltip"         text="Define como um ponto de produção divide seu produto entre consumidores do mesmo nível. Igualmente dá a mesma quantidade a todos; Por demanda favorece os negócios cujo estoque acaba primeiro."/>
+        <text name="revamp_setting_distributionMode_equal"           text="Igualmente"/>
+        <text name="revamp_setting_distributionMode_demand"          text="Por demanda"/>
+        <text name="revamp_setting_distributionCostFactor"           text="Custos de distribuição"/>
+        <text name="revamp_setting_distributionCostFactor_tooltip"   text="Define o custo de distribuir produtos entre pontos de produção. A 0 % a entrega é grátis; a 200 % cada entrega custa o dobro."/>
+        <text name="revamp_setting_storageActive"                    text="Extensão de armazenamento"/>
+        <text name="revamp_setting_storageActive_tooltip"            text="Ativa ou desativa o modo de saída Manter e a retirada manual como paletes ou fardos. Desligada, os produtos armazenados se comportam como Armazenando; a configuração é mantida."/>
+        <text name="revamp_setting_buyingActive"                     text="Comprar ingredientes"/>
+        <text name="revamp_setting_buyingActive_tooltip"             text="Permite comprar ingredientes diretamente no ponto de produção."/>
+        <text name="revamp_setting_sellingActive"                    text="Vender produtos"/>
+        <text name="revamp_setting_sellingActive_tooltip"            text="Permite vender produtos diretamente no ponto de produção."/>
+        <text name="revamp_setting_tradeRestriction"                 text="Compra e venda permitidas para"/>
+        <text name="revamp_setting_tradeRestriction_tooltip"         text="Define quem pode comprar ingredientes e vender produtos num ponto de produção. Gerente de produção significa quem tem a permissão Gerenciar produções."/>
+        <text name="revamp_setting_tradeRestriction_everyone"        text="Todos"/>
+        <text name="revamp_setting_tradeRestriction_farmManager"     text="Gerente da fazenda"/>
+        <text name="revamp_setting_tradeRestriction_productionAgent" text="Gerente de produção"/>
+        <text name="revamp_setting_directSellingPriceFactor"         text="Preço de venda direta"/>
+        <text name="revamp_setting_directSellingPriceFactor_tooltip" text="Define o pagamento da venda direta no ponto de produção. 100 % equivale ao preço cheio de mercado."/>
+        <text name="revamp_setting_weatherModesActive"               text="Clima e horário"/>
+        <text name="revamp_setting_weatherModesActive_tooltip"       text="Define se receitas podem depender do clima, estação e horário do dia. Desligado, toda linha de produção funciona em capacidade máxima 24h por dia."/>
+        <text name="revamp_setting_recipeSettingsActive"             text="Escolha de ingrediente pelos jogadores"/>
+        <text name="revamp_setting_recipeSettingsActive_tooltip"     text="Define se jogadores podem escolher qual ingrediente e potencializador uma linha usa. Desligado, vale sempre a configuração da própria produção."/>
+        <text name="revamp_settings_displayTitle"                    text="Production Revamp: exibição"/>
+        <text name="revamp_setting_showSharedIcon"                   text="Ícone de produção paralela"/>
+        <text name="revamp_setting_showSharedIcon_tooltip"           text="Mostra no menu de produção se um ponto roda todas as linhas ao mesmo tempo ou uma após a outra."/>
+        <text name="revamp_setting_showBuildingCosts"                text="Mostrar custos do prédio"/>
+        <text name="revamp_setting_showBuildingCosts_tooltip"        text="Mostra a manutenção mensal de cada ponto de produção no menu."/>
+        <text name="revamp_setting_showDistributionTargets"          text="Mostrar destinos de distribuição"/>
+        <text name="revamp_setting_showDistributionTargets_tooltip"  text="Mostra ao lado de cada produto na lista de saídas para onde ele é entregue primeiro."/>
+
+        <text name="revamp_help_title"                     text="Production Revamp"/>
+        <text name="revamp_help_menu_title"                text="Menu de produção"/>
+        <text name="revamp_help_menu_dualRoleTitle"        text="Cada produto uma única vez"/>
+        <text name="revamp_help_menu_dualRole"             text="Um produto que é ingrediente e produto ao mesmo tempo no mesmo ponto aparecia duas vezes. Agora aparece uma vez, em seção própria entre materiais de entrada e produtos de saída."/>
+        <text name="revamp_help_menu_sharedTitle"          text="Armazenamento compartilhado"/>
+        <text name="revamp_help_menu_shared"               text="Um asterisco após uma quantidade significa que vários produtos dividem o mesmo espaço. A capacidade mostrada é a que ainda resta livre para aquele produto e cai assim que outro produto ocupa espaço. O tamanho do espaço compartilhado aparece na caixa de informações abaixo."/>
+        <text name="revamp_help_menu_extrasTitle"          text="Informações adicionais"/>
+        <text name="revamp_help_menu_extras"               text="Abaixo do nome de cada ponto de produção você vê seus custos mensais do prédio. O símbolo ao lado de uma linha mostra se o ponto roda todas as linhas ao mesmo tempo ou uma após a outra. Ambos podem ser ocultados nas configurações."/>
+        <text name="revamp_help_menu_buttonsTitle"         text="Dois novos botões"/>
+        <text name="revamp_help_menu_buttons"              text="A barra inferior ganha Gerenciar e Retirar produtos. Ambos também estão disponíveis direto no prédio, sem passar pelo menu."/>
+        <text name="revamp_help_recipe_title"              text="Lendo receitas"/>
+        <text name="revamp_help_recipe_intro"              text="A receita de uma linha de produção aparece à direita do menu. Acima dos ingredientes você vê as condições para a linha funcionar; abaixo, os próprios ingredientes; por último, o que sai dela."/>
+        <text name="revamp_help_recipe_mixTitle"           text="Ingredientes à escolha"/>
+        <text name="revamp_help_recipe_mix"                text="Ingredientes sob um mesmo título são alternativas: só um é necessário e a linha continua funcionando enquanto um deles estiver no armazém. Assim uma receita pede qualquer grão em vez de trigo especificamente. Qual é usado é definido em Gerenciar, na aba Linhas de produção."/>
+        <text name="revamp_help_recipe_boostTitle"         text="Potencializadores"/>
+        <text name="revamp_help_recipe_boost"              text="Potencializadores são ingredientes extras opcionais que aumentam o rendimento. Se acabam, a produção continua e simplesmente rende menos. O grupo mostra qual fator está ativo e a receita mostra o efeito combinado de todos."/>
+        <text name="revamp_help_recipe_masterTitle"        text="Potencializadores mestres"/>
+        <text name="revamp_help_recipe_master"             text="Um potencializador mestre acelera a linha toda em vez de só aumentar o rendimento: mais é consumido e mais é produzido. De vários mestres, só um está em efeito; qual deles você define em Gerenciar, igual à escolha de ingrediente."/>
+        <text name="revamp_help_weather_title"             text="Clima e horário do dia"/>
+        <text name="revamp_help_weather_intro"             text="Algumas linhas dependem do clima ou do horário. Uma padaria tem horário de funcionamento, um secador solar só funciona com sol, um moinho de vento depende do vento. O que vale para cada linha aparece na receita acima dos ingredientes, uma linha por condição."/>
+        <text name="revamp_help_weather_stopTitle"         text="Quando nada acontece"/>
+        <text name="revamp_help_weather_stop"              text="Quando uma linha está parada, o menu diz o motivo em vez de funcionando: fora do horário, estação errada, mês errado ou clima insuficiente. Uma linha parada assim não consome, não produz e não gera custos. É diferente de uma linha sem ingrediente — essa continua funcionando e só espera material."/>
+        <text name="revamp_help_weather_speedTitle"        text="Mais rápido e mais devagar"/>
+        <text name="revamp_help_weather_speed"             text="Com o clima a linha não para, mas trabalha em velocidades diferentes. O quanto o clima a afeta agora aparece na caixa de informações ao lado de status, ciclos e custos. Algumas linhas têm carga base e seguem devagar mesmo no pior clima."/>
+        <text name="revamp_help_weather_storageTitle"      text="Armazém enchido pelo clima"/>
+        <text name="revamp_help_weather_storage"           text="Um armazém também pode encher ou esvaziar pelo clima sem produção nenhuma, uma caixa d&#x27;água da chuva por exemplo. Funciona mesmo sem nenhuma produção ligada no ponto."/>
+        <text name="revamp_help_manage_title"              text="Gerenciar"/>
+        <text name="revamp_help_manage_intro"              text="A janela Gerenciar lista todos os produtos de um ponto com quantidades exatas, não só barras, separados por serem ingrediente, produto ou ambos."/>
+        <text name="revamp_help_manage_outputTitle"        text="O que acontece com um produto"/>
+        <text name="revamp_help_manage_output"             text="Para cada produto você decide o que fazer: manter no armazém, vender na hora, distribuir a outros pontos de produção, ou armazenar e retirar depois como paletes ou fardos."/>
+        <text name="revamp_help_manage_tradeTitle"         text="Compra e venda"/>
+        <text name="revamp_help_manage_trade"              text="Ingredientes podem ser comprados e produtos vendidos direto no ponto de produção, sem dirigir nada. Comprar custa mais e vender paga menos que no mercado, então a conveniência tem preço. Produtos individuais podem ser excluídos disso."/>
+        <text name="revamp_help_manage_viewsTitle"         text="Mais visões"/>
+        <text name="revamp_help_manage_views"              text="A tecla de confirmação alterna entre Produtos, Linhas de produção e Distribuição, além de Animais em produções que os aceitam. Em Linhas você escolhe qual ingrediente usar quando há vários. Em Distribuição você decide quais pontos recebem seus produtos e em qual ordem."/>
+        <text name="revamp_help_distribution_title"        text="Distribuição"/>
+        <text name="revamp_help_distribution_intro"        text="Quando um produto está configurado para distribuir, o ponto o envia uma vez por hora de jogo às suas próprias produções que precisam dele como ingrediente. Quem recebe quanto é definido em Gerenciar, na visão Distribuição."/>
+        <text name="revamp_help_distribution_levelsTitle"  text="Os quatro níveis"/>
+        <text name="revamp_help_distribution_levels"       text="A barra de espaço altera o nível de cada consumidor. Primário é atendido primeiro; Secundário recebe o que os primários não conseguem mais levar; Restante recebe o que sobrar; Nunca não recebe nada. Sem alteração, todo destino fica em Restante, o que os coloca em pé de igualdade."/>
+        <text name="revamp_help_distribution_splitTitle"   text="Como a quantidade é dividida"/>
+        <text name="revamp_help_distribution_split"        text="Dentro de um nível, cada consumidor recebe a mesma quantidade. Se a divisão estiver como Por demanda nas configurações, os negócios cujo estoque acaba primeiro são atendidos até alcançarem os demais — um negócio recém-construído e vazio enche muito mais rápido assim. O que sobrar vai para todos proporcionalmente ao consumo."/>
+        <text name="revamp_help_distribution_runningTitle" text="Só para negócios ligados"/>
+        <text name="revamp_help_distribution_running"      text="Toda linha de produção ligada que precise do produto como ingrediente é abastecida — incluindo uma parada por horário, estação ou clima, para não arrancar sem estoque. Uma linha desligada não recebe nada. A lista continua mostrando todos os consumidores possíveis, inclusive os desligados."/>
+        <text name="revamp_help_distribution_limitTitle"   text="Limite"/>
+        <text name="revamp_help_distribution_limit"        text="O limite define até qual nível de estoque um destino é abastecido. Nenhum para entregas por completo; Cheio abastece sem limite. Isso deixa espaço para o que você mesmo entregar."/>
+        <text name="revamp_help_distribution_costsTitle"   text="O que a entrega custa"/>
+        <text name="revamp_help_distribution_costs"        text="Cada entrega custa conforme quantidade e distância, e é cobrada de quem recebe. A lista mostra por destino o valor por hora; um travessão significa que aquele destino não recebe nada com a configuração atual. No resumo financeiro esses custos aparecem como entrada própria, Custos de entrega."/>
+        <text name="revamp_help_spawn_title"               text="Retirando produtos"/>
+        <text name="revamp_help_spawn_intro"               text="Produtos armazenados podem ser retirados como paletes, fardos ou toras de madeira quando quiser, em vez de esperar o jogo colocar algo sozinho."/>
+        <text name="revamp_help_spawn_howTitle"            text="Como funciona"/>
+        <text name="revamp_help_spawn_how"                 text="Escolha o produto, depois a embalagem, depois a quantidade. Fardos vêm redondos ou quadrados nos tamanhos disponíveis para aquele produto; para toras de madeira você escolhe o comprimento. A quantidade de litros por unidade é sempre mostrada."/>
+        <text name="revamp_help_spawn_optionsTitle"        text="Cor do plástico e dono"/>
+        <text name="revamp_help_spawn_options"             text="Fardos que saem embalados recebem a cor de plástico que você escolher. No multiplayer você também decide a qual fazenda os produtos pertencem."/>
+        <text name="revamp_help_spawn_siloTitle"           text="Também em silos"/>
+        <text name="revamp_help_spawn_silo"                text="Um silo construído para isso faz o mesmo. Lá é acionado no seu próprio ponto de disparo no prédio."/>
+        <text name="revamp_help_animals_title"             text="Entregando animais"/>
+        <text name="revamp_help_animals_intro"             text="Algumas produções aceitam animais vivos como ingrediente, um matadouro por exemplo. Elas têm seu próprio ponto de disparo no prédio, onde você chega com um reboque de gado."/>
+        <text name="revamp_help_animals_howTitle"          text="Como funciona"/>
+        <text name="revamp_help_animals_how"               text="Leve o reboque ao ponto e permaneça no veículo. Depois escolha o grupo de animais do reboque e quantos deles quer entregar. Se um grupo não for aceito, o motivo aparece no lugar da quantidade."/>
+        <text name="revamp_help_animals_amountTitle"       text="O que um animal vale"/>
+        <text name="revamp_help_animals_amount"            text="A quantidade depende do tipo, da idade e da saúde do animal: animais mais velhos e saudáveis valem mais. Quais animais uma produção aceita e o que valem está listado em Gerenciar, na aba Animais."/>
+        <text name="revamp_help_settings_title"            text="Configurações"/>
+        <text name="revamp_help_settings_globalTitle"      text="Para o save inteiro"/>
+        <text name="revamp_help_settings_global"           text="Nas configurações, em Jogo, você encontra a seção Production Revamp. Lá um administrador desliga recursos para todos e define quem pode comprar e vender, quanto custa a distribuição e quanto paga a venda no local. O que for desligado também desaparece dos controles."/>
+        <text name="revamp_help_settings_displayTitle"     text="Só para você"/>
+        <text name="revamp_help_settings_display"          text="Em Geral há também Production Revamp: Exibição. Essas chaves afetam só a sua tela, não mudam nada no jogo e não precisam de direitos de administrador."/>
+        <text name="revamp_help_settings_keep"             text="Nada se perde ao desligar um recurso: destinos de distribuição, produtos armazenados e modos escolhidos continuam salvos e voltam a valer assim que a chave for religada."/>
+    </texts>
+</l10n>

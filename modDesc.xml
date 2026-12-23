@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="115">
     <author>Achimobil</author>
-    <contributors>Braeven, ilia2351_1</contributors>
-    <version>1.0.0.6</version>
+    <contributors>Braeven, ilia2351_1, Edgar Bovi</contributors>
+    <version>1.0.0.7</version>
     <title>
         <en>Production Revamp</en>
     </title>
@@ -51,6 +51,9 @@ Fehler und Anregungen gerne auf GitHub: https://github.com/Achimobil/FS25_Produc
 Die Beschreibung für Modder steht im Wiki: https://github.com/Achimobil/FS25_ProductionRevamp/wiki
 
 Changelog
+1.0.0.7
+- Brasilianisch-portugiesische Übersetzung hinzugefügt
+- Englischen Hinweistext zur Lager-Erweiterung korrigiert
 1.0.0.6 - Ukrainische Übersetzung hinzugefügt
 1.0.0.5 - Waren lassen sich an der Trocknungsanlage für Bananen aus Beans & Alpacas wieder auslagern
 1.0.0.4 - Der Knopf "Arbeiter verwalten" der Bananenwaschstation aus Beans & Alpacas wird im Produktionsmenü wieder angezeigt
