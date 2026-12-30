@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="115">
     <author>Achimobil</author>
-    <contributors>Braeven, ilia2351_1, Edgar Bovi</contributors>
-    <version>1.0.0.7</version>
+    <contributors>Braeven, ilia2351_1, Edgar Bovi, Maestro-Ralf</contributors>
+    <version>1.0.0.8</version>
     <title>
         <en>Production Revamp</en>
     </title>
@@ -51,6 +51,7 @@ Fehler und Anregungen gerne auf GitHub: https://github.com/Achimobil/FS25_Produc
 Die Beschreibung für Modder steht im Wiki: https://github.com/Achimobil/FS25_ProductionRevamp/wiki
 
 Changelog
+1.0.0.8 - Russische Übersetzung hinzugefügt
 1.0.0.7
 - Brasilianisch-portugiesische Übersetzung hinzugefügt
 - Englischen Hinweistext zur Lager-Erweiterung korrigiert

@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- Russian translation by Maestro-Ralf -->
+<l10n>
+    <texts>
+        <text name="revamp_ui_production_buildingCostsPerMonth"  text="Расходы на здание"/>
+        <text name="revamp_ui_production_mixGroup"               text="Смешанная группа %d"/>
+        <text name="revamp_ui_production_converterGroup"         text="Альтернативные ингредиенты"/>
+        <text name="revamp_ui_production_booster"                text="Ускоритель"/>
+        <text name="revamp_ui_production_masterBooster"          text="Главный ускоритель"/>
+        <text name="revamp_ui_production_boostFactorCurrent"     text="текущий: x%s"/>
+        <text name="revamp_ui_production_totalBoost"             text="Общее ускорение"/>
+        <text name="revamp_ui_production_sharedStorage"          text="Общее хранилище"/>
+        <text name="revamp_ui_production_weatherFactor"          text="Погодный фактор"/>
+        <text name="revamp_ui_production_modeSun"                text="В зависимости от солнечного света"/>
+        <text name="revamp_ui_production_modeNight"              text="В зависимости от лунного света"/>
+        <text name="revamp_ui_production_modeRain"               text="В зависимости от количества осадков"/>
+        <text name="revamp_ui_production_modeWind"               text="В зависимости от ветра"/>
+        <text name="revamp_ui_production_modeTemp"               text="В зависимости от тепла"/>
+        <text name="revamp_ui_production_modeTempNegative"       text="В зависимости от холода"/>
+        <text name="revamp_ui_production_modeHours"              text="Часы работы: %s"/>
+        <text name="revamp_ui_production_modeSeasons"            text="Времена года: %s"/>
+        <text name="revamp_ui_production_modeMonths"             text="Месяцы: %s"/>
+        <text name="revamp_ui_production_modeLimitBoosters"      text="Только сильнейший ускоритель"/>
+        <text name="revamp_ui_production_statusOutsideOfHours"   text="В нерабочее время"/>
+        <text name="revamp_ui_production_statusOutsideOfSeasons" text="Неподходящее время года"/>
+        <text name="revamp_ui_production_statusOutsideOfMonths"  text="Не тот месяц"/>
+        <text name="revamp_ui_production_statusNoWeather"        text="Недостаточно хорошая погода"/>
+        <text name="revamp_ui_season_spring"                     text="Весна"/>
+        <text name="revamp_ui_season_summer"                     text="Лето"/>
+        <text name="revamp_ui_season_autumn"                     text="Осень"/>
+        <text name="revamp_ui_season_winter"                     text="Зима"/>
+        <text name="revamp_ui_production_outputModeStore"        text="Складировать"/>
+        <text name="revamp_ui_production_outputModeManual"       text="Создать"/>
+        <text name="revamp_manageDialogTitle"                    text="Управлять"/>
+        <text name="revamp_manageSectionBoth"                    text="Ввод и вывод"/>
+        <text name="revamp_manageButton"                         text="Управлять"/>
+        <text name="revamp_chooseSpawnOptionsText"               text="Пожалуйста, выберите:"/>
+        <text name="revamp_storageOpenProduction"                text="Открыть меню производства."/>
+        <text name="revamp_storageEmpty"                         text="Хранилище пусто."/>
+        <text name="revamp_storageButtonSpawn"                   text="Забрать товары"/>
+        <text name="revamp_menuButtonOverflow"                   text="Production Revamp: Для производственного меню зарегистрировано больше кнопок, чем оно может отобразить. Поэтому последняя кнопка не отображается."/>
+        <text name="revamp_fillTypePalletsMissing"               text="Production Revamp: Другой мод предотвращает появление паллет. Какой именно мод это делает, написано в log.txt."/>
+        <text name="revamp_storageMax"                           text="Максимально"/>
+        <text name="revamp_storageNone"                          text="Нет"/>
+        <text name="revamp_storageAll"                           text="Все"/>
+        <text name="revamp_storageWoodLog"                       text="Бревно %d м"/>
+        <text name="revamp_buyButton"                            text="Купить"/>
+        <text name="revamp_sellButton"                           text="Продать"/>
+        <text name="revamp_descBuy"                              text="Купите товары в магазине и закажите доставку. Примечание: за доставку магазином взимается дополнительная плата."/>
+        <text name="revamp_descSell"                             text="Продажа товаров дилеру. Примечание: дилер заплатит меньше, если ему придется забирать товар самостоятельно."/>
+        <text name="revamp_buyMax"                               text="максимальный"/>
+        <text name="revamp_manageViewProductions"                text="Производственные линии"/>
+        <text name="revamp_manageViewFillTypes"                  text="Товары"/>
+        <text name="revamp_manageSectionProductions"             text="Производственные линии"/>
+        <text name="revamp_changeMixMode"                        text="Изменить выбор ингредиента"/>
+        <text name="revamp_changeBoostMode"                      text="Изменить выбор ускорителя"/>
+        <text name="revamp_mixModeLabel"                         text="Ингредиент"/>
+        <text name="revamp_boostModeLabel"                       text="Ускоритель"/>
+        <text name="revamp_mixMode_ASC"                          text="Первый в рецепте"/>
+        <text name="revamp_mixMode_DESC"                         text="Последний в рецепте"/>
+        <text name="revamp_mixMode_MOST"                         text="Наибольшая сумма"/>
+        <text name="revamp_mixMode_LEAST"                        text="Наименьшая сумма"/>
+        <text name="revamp_boostMode_ASC"                        text="Первый в рецепте"/>
+        <text name="revamp_boostMode_DESC"                       text="Последний в рецепте"/>
+        <text name="revamp_boostMode_MOST"                       text="Самый сильный ускоритель"/>
+        <text name="revamp_boostMode_LEAST"                      text="Самый слабый ускоритель"/>
+        <text name="revamp_manageViewDistribution"               text="Распределение"/>
+        <text name="revamp_manageSharedStorageHint"              text="Эти товары имеют общую вместимость хранилища %s."/>
+        <text name="revamp_changeDistributionLevel"              text="Изменить уровень распределения"/>
+        <text name="revamp_changeDistributionLimit"              text="Изменить лимит"/>
+        <text name="revamp_distributionLevel_PRIMARY"            text="Первичный"/>
+        <text name="revamp_distributionLevel_SECONDARY"          text="Вторичный"/>
+        <text name="revamp_distributionLevel_REST"               text="Остаток"/>
+        <text name="revamp_distributionLevel_NEVER"              text="Никогда"/>
+        <text name="revamp_distributionNoLimit"                  text="Без ограничений"/>
+        <text name="revamp_distributionLimitValue"               text="макс. %s"/>
+        <text name="revamp_distributionLimitFull"                text="Полный"/>
+        <text name="revamp_distributionCostsPerHour"             text="%s / час"/>
+        <text name="revamp_distributionNoTargets"                text="Нет доступных потребителей"/>
+        <text name="revamp_distributionTargetCapacity"           text="Объем хранилища: %s"/>
+        <text name="revamp_descDistributionLimit"                text="До какого уровня запасов следует обеспечивать этот целевой показатель?"/>
+        <text name="finance_productionDeliveryCosts"             text="Стоимость доставки"/>
+
+        <text name="revamp_transferAnimals"           text="Передать животных"/>
+        <text name="revamp_animalDeliveryTitle"       text="Доставить животных на производство"/>
+        <text name="revamp_animalDeliveryDescription" text="Стоимость животного зависит от его вида, возраста и состояния здоровья."/>
+        <text name="revamp_animalAmountPerAnimal"     text="Объем поставки на одно животное"/>
+        <text name="revamp_animalAmountTotal"         text="Общая сумма"/>
+        <text name="revamp_animalCountSingular"       text="%d животное"/>
+        <text name="revamp_animalCount"               text="Животных: %d"/>
+        <text name="revamp_animalAgeError"            text="Возраст животных должен составлять от %s до %s месяцев."/>
+        <text name="revamp_animalAgeErrorFrom"        text="Животным должно быть не менее %s месяцев."/>
+        <text name="revamp_animalHealthError"         text="Здоровье животных должно быть в пределах от %s %% до %s %%."/>
+        <text name="revamp_animalNotValid"            text="Этот вид животных здесь не допускается."/>
+        <text name="revamp_animalNotValidForTrigger"  text="Этот тип животных не поддерживается на данном триггере."/>
+        <text name="revamp_animalNoSpace"             text="Склад этого производства заполнен."/>
+        <text name="revamp_animalAgeFrom"             text="от %s"/>
+        <text name="revamp_manageViewAnimals"         text="Животные"/>
+        <text name="revamp_manageSectionAnimals"      text="Принимаемые животные"/>
+
+        <text name="revamp_settings_title"                           text="Production Revamp"/>
+        <text name="revamp_setting_distributionActive"               text="Распределение"/>
+        <text name="revamp_setting_distributionActive_tooltip"       text="Включает или отключает распределение между производственными точками. В выключенном состоянии игра снова распределяет ресурсы самостоятельно, при этом сохраняются заданные цели."/>
+        <text name="revamp_setting_distributionMode"                 text="Распределение долей"/>
+        <text name="revamp_setting_distributionMode_tooltip"         text="Определяет, как производственная точка распределяет свою продукцию между несколькими потребителями на одном уровне. При распределении «Равномерно» каждому достается одинаковое количество, при распределении «По требованию» приоритет отдается предприятиям, запасы которых заканчиваются первыми."/>
+        <text name="revamp_setting_distributionMode_equal"           text="Равномерно"/>
+        <text name="revamp_setting_distributionMode_demand"          text="По требованию"/>
+        <text name="revamp_setting_distributionCostFactor"           text="Затраты на дистрибуцию"/>
+        <text name="revamp_setting_distributionCostFactor_tooltip"   text="Определяет, насколько дорого обходится доставка товаров между производственными точками. При 0 % доставка бесплатна, при 200 % каждая доставка обходится в два раза дороже."/>
+        <text name="revamp_setting_storageActive"                    text="Расширение хранилища"/>
+        <text name="revamp_setting_storageActive_tooltip"            text="Включает или выключает режим вывода «Складировать» и ручную разгрузку в виде паллет или тюков. В выключенном состоянии хранимые товары ведут себя как в режиме «Хранение», сама настройка сохраняется."/>
+        <text name="revamp_setting_buyingActive"                     text="Купить ингредиенты"/>
+        <text name="revamp_setting_buyingActive_tooltip"             text="Позволяет закупать ингредиенты непосредственно на производстве."/>
+        <text name="revamp_setting_sellingActive"                    text="Продавать товары"/>
+        <text name="revamp_setting_sellingActive_tooltip"            text="Позволяет продавать продукцию непосредственно на этапе производства."/>
+        <text name="revamp_setting_tradeRestriction"                 text="Разрешены покупка и продажа для"/>
+        <text name="revamp_setting_tradeRestriction_tooltip"         text="Определяет, кто может закупать ингредиенты и продавать продукцию на производстве. «Менеджер по производству» — это любой сотрудник, имеющий разрешение «Управление производством»."/>
+        <text name="revamp_setting_tradeRestriction_everyone"        text="Каждый"/>
+        <text name="revamp_setting_tradeRestriction_farmManager"     text="Управляющий фермой"/>
+        <text name="revamp_setting_tradeRestriction_productionAgent" text="Менеджер по производству"/>
+        <text name="revamp_setting_directSellingPriceFactor"         text="Цена прямой продажи"/>
+        <text name="revamp_setting_directSellingPriceFactor_tooltip" text="Определяет, сколько можно выручить от продажи непосредственно на производстве.  100 % — это полная рыночная цена."/>
+        <text name="revamp_setting_weatherModesActive"               text="Погода и время"/>
+        <text name="revamp_setting_weatherModesActive_tooltip"       text="Определяет, могут ли рецепты зависеть от погоды, времени года и времени суток. В выключенном состоянии все производственные линии работают на полную мощность круглосуточно."/>
+        <text name="revamp_setting_recipeSettingsActive"             text="Выбор ингредиентов игроками"/>
+        <text name="revamp_setting_recipeSettingsActive_tooltip"     text="Определяет, могут ли игроки выбирать, какой ингредиент и ускоритель использовать на производственной линии. Если этот параметр выключен, всегда используется настройка, установленная на самой производственной линии."/>
+        <text name="revamp_settings_displayTitle"                    text="Production Revamp: дисплей"/>
+        <text name="revamp_setting_showSharedIcon"                   text="Значок параллельного производства"/>
+        <text name="revamp_setting_showSharedIcon_tooltip"           text="В меню производства отображается, задействует ли производственный объект все свои линии одновременно или поочерёдно."/>
+        <text name="revamp_setting_showBuildingCosts"                text="Показывать расходы на здание"/>
+        <text name="revamp_setting_showBuildingCosts_tooltip"        text="Показывает ежемесячные расходы на содержание каждой производственной точки в меню производства."/>
+        <text name="revamp_setting_showDistributionTargets"          text="Показать целевые показатели распределения"/>
+        <text name="revamp_setting_showDistributionTargets_tooltip"  text="Показывает, куда в первую очередь доставляется каждый товар из списка."/>
+
+        <text name="revamp_help_title"                     text="Production Revamp"/>
+        <text name="revamp_help_menu_title"                text="Производственное меню"/>
+        <text name="revamp_help_menu_dualRoleTitle"        text="Каждый товар только один раз"/>
+        <text name="revamp_help_menu_dualRole"             text="Товар, который одновременно является ингредиентом и продуктом одного и того же производства, раньше указывался дважды. Теперь он отображается один раз, в отдельном разделе между входящими материалами и исходящими продуктами."/>
+        <text name="revamp_help_menu_sharedTitle"          text="Общее хранилище"/>
+        <text name="revamp_help_menu_shared"               text="Звездочка рядом с количеством означает, что несколько товаров занимают одно и то же место на складе. Указанная емкость - это объем, который в данный момент еще свободен для данного товара, и он уменьшается, как только увеличивается количество других товаров. Размер общего пространства указан в информационном поле ниже."/>
+        <text name="revamp_help_menu_extrasTitle"          text="Дополнительная информация"/>
+        <text name="revamp_help_menu_extras"               text="Под названием каждой производственной точки вы можете увидеть ее ежемесячные расходы на здание. Символ рядом с производственной линией показывает, запускает ли точка все линии одновременно или одну за другой. Обе могут быть скрыты в настройках."/>
+        <text name="revamp_help_menu_buttonsTitle"         text="Две новые кнопки"/>
+        <text name="revamp_help_menu_buttons"              text="На нижней панели появляются кнопки «Управлять» и «Забрать товары». Обе эти функции также доступны непосредственно у самого здания,заходить в меню для этого не требуется."/>
+        <text name="revamp_help_recipe_title"              text="Чтение рецептов"/>
+        <text name="revamp_help_recipe_intro"              text="Рецепт производственной линии отображается в правой части меню производства. Над списком ингредиентов указаны условия, при которых линия вообще может работать; ниже — сами ингредиенты, а в самом низу — то, что получается в результате."/>
+        <text name="revamp_help_recipe_mixTitle"           text="Ингредиенты на выбор"/>
+        <text name="revamp_help_recipe_mix"                text="Ингредиенты под общим названием являются альтернативными: требуется только один из них, и линия работает до тех пор, пока один из них находится на хранении. Именно так в рецепте указывается “любое зерно”, а не только пшеница. Какой из них используется, определяется в диалоговом окне «Управлять» в разделе «Производственные линии»." />
+        <text name="revamp_help_recipe_boostTitle"         text="Ускорители"/>
+        <text name="revamp_help_recipe_boost"              text="Ускорители - это необязательные дополнительные ингредиенты, которые увеличивают урожай. Если они заканчиваются, производство продолжается, просто выход становится меньше. В группе ускорителей указано, какой фактор действует в данный момент, а в рецепте показан суммарный эффект всех ускорителей вместе взятых."/>
+        <text name="revamp_help_recipe_masterTitle"        text="Главные ускорители"/>
+        <text name="revamp_help_recipe_master"             text="Главный ускоритель ускоряет работу всей линии, а не только увеличивает урожай: больше потребляется и больше получается. Из нескольких главных ускорителей действует только один, и какой именно, вы выбираете в диалоговом окне управления, так же как и при выборе ингредиента."/>
+        <text name="revamp_help_weather_title"             text="Погода и время суток"/>
+        <text name="revamp_help_weather_intro"             text="Некоторые производственные линии зависят от погоды или времени суток. Пекарня работает в определенные часы, солнечная сушилка работает только при солнечном свете, ветряная мельница - в зависимости от ветра. Требования к линии указаны в рецепте над ингредиентами, по одной строке для каждого условия."/>
+        <text name="revamp_help_weather_stopTitle"         text="Когда ничего не происходит"/>
+        <text name="revamp_help_weather_stop"              text="Когда линия останавливается, в производственном меню указывается причина, а не “работает”: нерабочие часы, неподходящее время года, неподходящий месяц или плохая погода. Такая остановка линии ничего не потребляет, ничего не производит и не требует никаких эксплуатационных расходов. Это отличается от линии, в которой отсутствует ингредиент, – она продолжает работать и ждет только сырья."/>
+        <text name="revamp_help_weather_speedTitle"        text="Быстрее и медленнее"/>
+        <text name="revamp_help_weather_speed"             text="В зависимости от погоды линия не останавливается, но работает с разной скоростью. Насколько сильно погода влияет на нее в данный момент, показано в информационном поле рядом со статусом, циклами и стоимостью. Некоторые линии имеют базовую нагрузку и продолжают работать медленно даже в самую плохую погоду."/>
+        <text name="revamp_help_weather_storageTitle"      text="Хранилище, которое заполняет погода"/>
+        <text name="revamp_help_weather_storage"           text="Хранилище также может заполняться или опорожняться в зависимости от погодных условий, при этом производство не производится вообще, например, в дождеприемной бочке. Это работает, даже если в данный момент производство не включено."/>
+        <text name="revamp_help_manage_title"              text="Управлять"/>
+        <text name="revamp_help_manage_intro"              text="В диалоговом окне управления отображается список всех товаров производственной точки с указанием точного количества, а не только в виде полос, с разбивкой по категориям: ингредиент, продукт или и то, и другое."/>
+        <text name="revamp_help_manage_outputTitle"        text="Что происходит с продуктом"/>
+        <text name="revamp_help_manage_output"             text="Для каждого продукта вы сами решаете, что с ним делать: хранить его на складе, продавать сразу же, распределять по другим производственным точкам или хранить и вывозить позже в виде поддонов или тюков."/>
+        <text name="revamp_help_manage_tradeTitle"         text="Покупка и продажа"/>
+        <text name="revamp_help_manage_trade"              text="Ингредиенты можно покупать, а продукты продавать прямо на производстве, без необходимости чего-либо перевозить. Покупка обходится дороже, а продажа - дешевле, чем на рынке, поэтому удобство имеет свою цену. Отдельные товары могут быть исключены из этого списка."/>
+        <text name="revamp_help_manage_viewsTitle"         text="Другие виды"/>
+        <text name="revamp_help_manage_views"              text="Кнопка подтверждения позволяет переключаться между товарами, производственными линиями и распределением, а также животными на производстве, которое их принимает. В разделе производственные линии вы выбираете, какой ингредиент использовать, если возможно использовать несколько. В разделе распределение вы решаете, в какие производственные точки будут поступать ваши продукты и в каком порядке."/>
+        <text name="revamp_help_distribution_title"        text="Распределение"/>
+        <text name="revamp_help_distribution_intro"        text="Когда продукт настроен на распределение, производственная точка отправляет его раз в час игры на ваши собственные производства, которым он нужен в качестве ингредиента. Кто и в каком количестве его получит, указывается в диалоговом окне «Управлять» в окне «Распределение»."/>
+        <text name="revamp_help_distribution_levelsTitle"  text="Четыре уровня"/>
+        <text name="revamp_help_distribution_levels"       text="Клавиша «пробел» переключает уровень каждого потребителя. «Первичный» обслуживается первым, «Вторичный» получает то, что больше не могут принимать первичные потребители, «Остаток» - то, что остается после этого, и «Никогда» - вообще ничего. Без каких-либо изменений каждая цель остается в «Остатке», что ставит их всех в равное положение."/>
+        <text name="revamp_help_distribution_splitTitle"   text="Как распределяется количество"/>
+        <text name="revamp_help_distribution_split"        text="В пределах одного уровня каждый потребитель получает одинаковое количество. Если вместо этого в настройках установлено распределение «По требованию», то предприятия, запасы которых заканчиваются первыми, обслуживаются до тех пор, пока они не догонят остальных - так только что построенный, но еще пустой бизнес заполняется гораздо быстрее. Все, что остается после этого, достается каждому пропорционально его потреблению."/>
+        <text name="revamp_help_distribution_runningTitle" text="Только для действующих предприятий"/>
+        <text name="revamp_help_distribution_running"      text="Каждая включенная производственная линия, которая нуждается в продукте в качестве ингредиента, снабжается, в том числе и та, которая простаивает из-за времени работы, сезона или погодных условий, поэтому она не запускается без наличия запасов. Отключенная линия ничего не получает. В списке по-прежнему указаны все возможные потребители, включая отключенные."/>
+        <text name="revamp_help_distribution_limitTitle"   text="Лимит"/>
+        <text name="revamp_help_distribution_limit"        text="Лимит устанавливает уровень запасов, до которого может быть поставлена цель. «Нет» полностью останавливает поставки, «Полный» — поставляет без ограничения. Это оставляет место для того, что вы доставляете самостоятельно."/>
+        <text name="revamp_help_distribution_costsTitle"   text="Какие затраты на доставку"/>
+        <text name="revamp_help_distribution_costs"        text="Каждая доставка стоит денег, в зависимости от суммы и расстояния, и взимается с получателя. В списке для каждого адресата указано, сколько это стоит в час; прочерк означает, что этот адресат ничего не получает при текущей настройке. В обзоре финансов эти расходы отображаются как отдельная запись «Стоимость доставки»."/>
+        <text name="revamp_help_spawn_title"               text="Вывоз товара"/>
+        <text name="revamp_help_spawn_intro"               text="Сохраненные продукты можно вынимать в виде поддонов, тюков или деревянных поленьев в любое удобное для вас время, вместо того чтобы ждать, пока игра разместит что-то сама."/>
+        <text name="revamp_help_spawn_howTitle"            text="Как это работает"/>
+        <text name="revamp_help_spawn_how"                 text="Выберите товар, затем упаковку, затем количество. Тюки бывают круглыми или квадратными, в зависимости от размеров, доступных для данного товара, а для деревянных поленьев вы выбираете длину. Всегда указывается количество литров на единицу товара."/>
+        <text name="revamp_help_spawn_optionsTitle"        text="Цвет упаковки и владелец"/>
+        <text name="revamp_help_spawn_options"             text="Упакованные тюки приобретают цвет упаковки по вашему выбору. В многопользовательской игре вы также решаете, какой ферме должен принадлежать товар."/>
+        <text name="revamp_help_spawn_siloTitle"           text="И в бункерах тоже"/>
+        <text name="revamp_help_spawn_silo"                text="Бункер, построенный для него, может делать то же самое. Там он запускается от собственного триггера у здания."/>
+        <text name="revamp_help_animals_title"             text="Доставка животных"/>
+        <text name="revamp_help_animals_intro"             text="На некоторых производствах в качестве ингредиента используются живые животные, например, на бойнях. У них есть собственный триггер в здании, к которому вы подъезжаете с прицепом для скота."/>
+        <text name="revamp_help_animals_howTitle"          text="Как это работает"/>
+        <text name="revamp_help_animals_how"               text="Подъезжайте на трейлере к триггеру и оставайтесь в автомобиле. Затем выберите группу животных из вашего трейлера и укажите, сколько животных вы хотите доставить. Если группа не принята, причина отказа указана там, где обычно отображается количество."/>
+        <text name="revamp_help_animals_amountTitle"       text="Сколько стоит это животное"/>
+        <text name="revamp_help_animals_amount"            text="Сумма зависит от вида животного, его возраста и состояния здоровья: старые и здоровые животные стоят дороже. Какие животные принимаются на производство и какова их стоимость, указано в диалоговом окне «Управлять» в разделе «Животные»."/>
+        <text name="revamp_help_settings_title"            text="Настройки"/>
+        <text name="revamp_help_settings_globalTitle"      text="Для всей сохраненной игры"/>
+        <text name="revamp_help_settings_global"           text="В настройках, в разделе «Игра», вы найдете раздел «Production Revamp». Там администратор отключает отдельные функции для всех и определяет, кто может покупать и продавать, сколько стоит распространение и сколько платят за продажу на месте. Все, что отключено, также исчезает из элементов управления."/>
+        <text name="revamp_help_settings_displayTitle"     text="Только для тебя"/>
+        <text name="revamp_help_settings_display"          text="В разделе «Общие» также есть «Production Revamp: дисплей». Эти настройки влияют только на ваш собственный экран, ничего не меняют в самой игре и не требуют прав администратора."/>
+        <text name="revamp_help_settings_keep"             text="При отключении функции ничего не теряется: цели распределения, сохраненные товары и выбранные режимы сохраняются и применяются снова, как только переключатель снова включается."/>
+    </texts>
+</l10n>
