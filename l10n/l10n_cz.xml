@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- Czech translation by Mapolap -->
+<l10n>
+    <texts>
+        <text name="revamp_ui_production_buildingCostsPerMonth"  text="Náklady na budovu"/>
+        <text name="revamp_ui_production_mixGroup"               text="Skupina míchání %d"/>
+        <text name="revamp_ui_production_converterGroup"         text="Alternativní ingredience"/>
+        <text name="revamp_ui_production_booster"                text="Urychlovač"/>
+        <text name="revamp_ui_production_masterBooster"          text="Hlavní urychlovač"/>
+        <text name="revamp_ui_production_boostFactorCurrent"     text="aktuální: x%s"/>
+        <text name="revamp_ui_production_totalBoost"             text="Celkové zrychlení"/>
+        <text name="revamp_ui_production_sharedStorage"          text="Sdílené úložiště"/>
+        <text name="revamp_ui_production_weatherFactor"          text="Faktor počasí"/>
+        <text name="revamp_ui_production_modeSun"                text="Podle slunečního svitu"/>
+        <text name="revamp_ui_production_modeNight"              text="Podle měsíčního svitu"/>
+        <text name="revamp_ui_production_modeRain"               text="Podle srážek"/>
+        <text name="revamp_ui_production_modeWind"               text="Podle větru"/>
+        <text name="revamp_ui_production_modeTemp"               text="Podle tepla"/>
+        <text name="revamp_ui_production_modeTempNegative"       text="Podle chladu"/>
+        <text name="revamp_ui_production_modeHours"              text="Otevírací doba: %s"/>
+        <text name="revamp_ui_production_modeSeasons"            text="Roční období: %s"/>
+        <text name="revamp_ui_production_modeMonths"             text="Měsíce: %s"/>
+        <text name="revamp_ui_production_modeLimitBoosters"      text="Pouze nejsilnější urychlovač"/>
+        <text name="revamp_ui_production_statusOutsideOfHours"   text="Mimo otevírací dobu"/>
+        <text name="revamp_ui_production_statusOutsideOfSeasons" text="Nesprávné roční období"/>
+        <text name="revamp_ui_production_statusOutsideOfMonths"  text="Nesprávný měsíc"/>
+        <text name="revamp_ui_production_statusNoWeather"        text="Nedostatečné počasí"/>
+        <text name="revamp_ui_season_spring"                     text="Jaro"/>
+        <text name="revamp_ui_season_summer"                     text="Léto"/>
+        <text name="revamp_ui_season_autumn"                     text="Podzim"/>
+        <text name="revamp_ui_season_winter"                     text="Zima"/>
+        <text name="revamp_ui_production_outputModeStore"        text="Ponechat"/>
+        <text name="revamp_ui_production_outputModeManual"       text="Vysypat"/>
+        <text name="revamp_manageDialogTitle"                    text="Spravovat"/>
+        <text name="revamp_manageSectionBoth"                    text="Vstup a výstup"/>
+        <text name="revamp_manageButton"                         text="Spravovat"/>
+        <text name="revamp_chooseSpawnOptionsText"               text="Zvolte prosím:"/>
+        <text name="revamp_storageOpenProduction"                text="Otevřít produkční menu."/>
+        <text name="revamp_storageEmpty"                         text="Úložiště je prázdné."/>
+        <text name="revamp_storageButtonSpawn"                   text="Vysypat zboží"/>
+        <text name="revamp_menuButtonOverflow"                   text="Production Revamp: Pro produkční menu je zaregistrováno více tlačítek, než kolik se jich vejde na obrazovku. Poslední tlačítko se proto nezobrazuje."/>
+        <text name="revamp_fillTypePalletsMissing"               text="Production Revamp: Jiný mód brání spawnování palet. Který mód to způsobuje, je zapsáno v souboru log.txt."/>
+        <text name="revamp_storageMax"                           text="Max"/>
+        <text name="revamp_storageNone"                          text="Žádné"/>
+        <text name="revamp_storageAll"                           text="Vše"/>
+        <text name="revamp_storageWoodLog"                       text="Kmen stromu %d m"/>
+        <text name="revamp_buyButton"                            text="Koupit"/>
+        <text name="revamp_sellButton"                           text="Prodat"/>
+        <text name="revamp_descBuy"                              text="Kupte zboží u prodejce a nechte si ho doručit. Poznámka: Prodejce si účtuje více, pokud doručuje sám."/>
+        <text name="revamp_descSell"                             text="Prodejte zboží obchodníkovi. Poznámka: Obchodník platí méně, pokud si musí zboží vyzvednout sám."/>
+        <text name="revamp_buyMax"                               text="maximum"/>
+        <text name="revamp_manageViewProductions"                text="Výrobní linky"/>
+        <text name="revamp_manageViewFillTypes"                  text="Zboží"/>
+        <text name="revamp_manageSectionProductions"             text="Výrobní linky"/>
+        <text name="revamp_changeMixMode"                        text="Změnit výběr ingrediencí"/>
+        <text name="revamp_changeBoostMode"                      text="Změnit výběr urychlovače"/>
+        <text name="revamp_mixModeLabel"                         text="Ingredience"/>
+        <text name="revamp_boostModeLabel"                       text="Urychlovač"/>
+        <text name="revamp_mixMode_ASC"                          text="První v receptu"/>
+        <text name="revamp_mixMode_DESC"                         text="Poslední v receptu"/>
+        <text name="revamp_mixMode_MOST"                         text="Největší množství"/>
+        <text name="revamp_mixMode_LEAST"                        text="Nejmenší množství"/>
+        <text name="revamp_boostMode_ASC"                        text="První v receptu"/>
+        <text name="revamp_boostMode_DESC"                       text="Poslední v receptu"/>
+        <text name="revamp_boostMode_MOST"                       text="Nejsilnější urychlovač"/>
+        <text name="revamp_boostMode_LEAST"                      text="Nejslabší urychlovač"/>
+        <text name="revamp_manageViewDistribution"               text="Distribuce"/>
+        <text name="revamp_manageSharedStorageHint"              text="Toto zboží sdílí kapacitu úložiště %s."/>
+        <text name="revamp_changeDistributionLevel"              text="Změnit úroveň distribuce"/>
+        <text name="revamp_changeDistributionLimit"              text="Změnit limit"/>
+        <text name="revamp_distributionLevel_PRIMARY"            text="Primární"/>
+        <text name="revamp_distributionLevel_SECONDARY"          text="Sekundární"/>
+        <text name="revamp_distributionLevel_REST"               text="Zbytek"/>
+        <text name="revamp_distributionLevel_NEVER"              text="Nikdy"/>
+        <text name="revamp_distributionNoLimit"                  text="Bez limitu"/>
+        <text name="revamp_distributionLimitValue"               text="max. %s"/>
+        <text name="revamp_distributionLimitFull"                text="Plné"/>
+        <text name="revamp_distributionCostsPerHour"             text="%s / hod."/>
+        <text name="revamp_distributionNoTargets"                text="Žádní odběratelé nejsou k dispozici"/>
+        <text name="revamp_distributionTargetCapacity"           text="Kapacita úložiště: %s"/>
+        <text name="revamp_descDistributionLimit"                text="Do jaké výše zásoby má být tento cíl zásobován?"/>
+        <text name="finance_productionDeliveryCosts"             text="Náklady na doručení"/>
+
+        <text name="revamp_transferAnimals"           text="Přesunout zvířata"/>
+        <text name="revamp_animalDeliveryTitle"       text="Doručit zvířata do výroby"/>
+        <text name="revamp_animalDeliveryDescription" text="Hodnota zvířete závisí na jeho druhu, věku a zdraví."/>
+        <text name="revamp_animalAmountPerAnimal"     text="Množství za zvíře"/>
+        <text name="revamp_animalAmountTotal"         text="Celkové množství"/>
+        <text name="revamp_animalCountSingular"       text="%d zvíře"/>
+        <text name="revamp_animalCount"               text="%d zvířat"/>
+        <text name="revamp_animalAgeError"            text="Zvířata musí být stará mezi %s a %s měsíci."/>
+        <text name="revamp_animalAgeErrorFrom"        text="Zvířata musí být stará alespoň %s měsíců."/>
+        <text name="revamp_animalHealthError"         text="Zvířata musí mít zdraví mezi %s %% a %s %%."/>
+        <text name="revamp_animalNotValid"            text="Tento druh zvířete zde není akceptován."/>
+        <text name="revamp_animalNotValidForTrigger"  text="Tento druh zvířete není na tomto spouštěči akceptován."/>
+        <text name="revamp_animalNoSpace"             text="Úložiště této výroby je plné."/>
+        <text name="revamp_animalAgeFrom"             text="od %s"/>
+        <text name="revamp_manageViewAnimals"         text="Zvířata"/>
+        <text name="revamp_manageSectionAnimals"      text="Akceptovaná zvířata"/>
+
+        <text name="revamp_settings_title"                           text="Production Revamp"/>
+        <text name="revamp_setting_distributionActive"               text="Distribuce"/>
+        <text name="revamp_setting_distributionActive_tooltip"       text="Zapíná nebo vypíná distribuci mezi výrobními místy. Když je vypnutá, hra opět rozděluje zboží sama, nakonfigurované cíle zůstanou zachovány."/>
+        <text name="revamp_setting_distributionMode"                 text="Rozdělení distribuce"/>
+        <text name="revamp_setting_distributionMode_tooltip"         text="Určuje, jak výrobní místo dělí svůj produkt mezi několik spotřebitelů na stejné úrovni. „Rovnoměrně“ dá každému stejné množství, „Podle poptávky“ upřednostňuje podniky, kterým zásoby docházejí dříve."/>
+        <text name="revamp_setting_distributionMode_equal"           text="Rovnoměrně"/>
+        <text name="revamp_setting_distributionMode_demand"          text="Podle poptávky"/>
+        <text name="revamp_setting_distributionCostFactor"           text="Náklady na distribuci"/>
+        <text name="revamp_setting_distributionCostFactor_tooltip"   text="Určuje, jak drahá je distribuce zboží mezi výrobními místy. Při 0 % je doručení zdarma, při 200 % stojí každé doručení dvakrát tolik."/>
+        <text name="revamp_setting_storageActive"                    text="Rozšíření úložiště"/>
+        <text name="revamp_setting_storageActive_tooltip"            text="Zapíná nebo vypíná výstupní režim „Ponechat“ a ruční vykládku jako palety nebo balíky. Když je vypnuto, uložené zboží se chová jako „Uskladňování“, samotné nastavení zůstane zachováno."/>
+        <text name="revamp_setting_buyingActive"                     text="Kupovat ingredience"/>
+        <text name="revamp_setting_buyingActive_tooltip"             text="Umožňuje nákup ingrediencí přímo ve výrobním místě."/>
+        <text name="revamp_setting_sellingActive"                    text="Prodat produkty"/>
+        <text name="revamp_setting_sellingActive_tooltip"            text="Umožňuje prodej produktů přímo ve výrobním místě."/>
+        <text name="revamp_setting_tradeRestriction"                 text="Nákup a prodej povolen pro"/>
+        <text name="revamp_setting_tradeRestriction_tooltip"         text="Určuje, kdo může kupovat ingredience a prodávat produkty ve výrobním místě. „Správce výroby“ znamená každého, kdo má oprávnění „Spravovat výrobu“."/>
+        <text name="revamp_setting_tradeRestriction_everyone"        text="Každý"/>
+        <text name="revamp_setting_tradeRestriction_farmManager"     text="Správce farmy"/>
+        <text name="revamp_setting_tradeRestriction_productionAgent" text="Správce výroby"/>
+        <text name="revamp_setting_directSellingPriceFactor"         text="Cena přímého prodeje"/>
+        <text name="revamp_setting_directSellingPriceFactor_tooltip" text="Určuje, kolik vynese prodej přímo ve výrobním místě. 100 % odpovídá plné tržní ceně."/>
+        <text name="revamp_setting_weatherModesActive"               text="Počasí a čas"/>
+        <text name="revamp_setting_weatherModesActive_tooltip"       text="Určuje, zda recepty mohou záviset na počasí, ročním období a denní době. Když je vypnuto, každá výrobní linka běží naplno 24 hodin denně."/>
+        <text name="revamp_setting_recipeSettingsActive"             text="Výběr ingrediencí hráči"/>
+        <text name="revamp_setting_recipeSettingsActive_tooltip"     text="Určuje, zda si hráči mohou vybrat, jakou ingredienci a urychlovač výrobní linka používá. Když je vypnuto, vždy platí vlastní nastavení výroby."/>
+        <text name="revamp_settings_displayTitle"                    text="Production Revamp: zobrazení"/>
+        <text name="revamp_setting_showSharedIcon"                   text="Ikona paralelní výroby"/>
+        <text name="revamp_setting_showSharedIcon_tooltip"           text="V produkčním menu ukazuje, zda výrobní místo spouští všechny linky najednou, nebo jednu po druhé."/>
+        <text name="revamp_setting_showBuildingCosts"                text="Zobrazit náklady na budovu"/>
+        <text name="revamp_setting_showBuildingCosts_tooltip"        text="Zobrazuje měsíční údržbu každého výrobního místa v produkčním menu."/>
+        <text name="revamp_setting_showDistributionTargets"          text="Zobrazit distribuční cíle"/>
+        <text name="revamp_setting_showDistributionTargets_tooltip"  text="Zobrazuje za každým produktem v seznamu výstupů, kam se doručuje jako první."/>
+
+        <text name="revamp_help_title"                      text="Production Revamp"/>
+        <text name="revamp_help_menu_title"                 text="Produkční menu"/>
+        <text name="revamp_help_menu_dualRoleTitle"         text="Každé zboží jen jednou"/>
+        <text name="revamp_help_menu_dualRole"              text="Zboží, které je ve stejném výrobním místě zároveň ingrediencí i produktem, se dříve zobrazovalo dvakrát. Nyní se zobrazuje jen jednou, ve vlastní sekci mezi vstupními surovinami a výstupními produkty."/>
+        <text name="revamp_help_menu_sharedTitle"           text="Sdílené úložiště"/>
+        <text name="revamp_help_menu_shared"                text="Hvězdička za množstvím znamená, že se o stejný skladovací prostor dělí více druhů zboží. Zobrazená kapacita ukazuje, kolik místa je pro dané zboží aktuálně volného, a klesá, jakmile přibude jiné zboží. Velikost sdíleného prostoru je uvedena v informačním poli níže."/>
+        <text name="revamp_help_menu_extrasTitle"           text="Další informace"/>
+        <text name="revamp_help_menu_extras"                text="Pod názvem každého výrobního místa vidíte jeho měsíční náklady na budovu. Symbol vedle výrobní linky ukazuje, zda podnik spouští všechny linky současně, nebo jednu po druhé. Obojí lze skrýt v nastavení."/>
+        <text name="revamp_help_menu_buttonsTitle"          text="Dvě nová tlačítka"/>
+        <text name="revamp_help_menu_buttons"               text="Spodní lišta získává tlačítka „Spravovat“ a „Vysypat zboží“. Obě jsou dostupná také přímo u budovy, aniž byste museli otevírat menu."/>
+        <text name="revamp_help_recipe_title"               text="Čtení receptů"/>
+        <text name="revamp_help_recipe_intro"               text="Recept výrobní linky se zobrazuje v pravé části produkčního menu. Nad ingrediencemi vidíte podmínky, za kterých linka vůbec běží, pod nimi samotné ingredience a nakonec to, co se z nich vyrobí."/>
+        <text name="revamp_help_recipe_mixTitle"            text="Ingredience na výběr"/>
+        <text name="revamp_help_recipe_mix"                 text="Ingredience pod společným nadpisem jsou alternativy: stačí pouze jedna z nich a linka běží dál, dokud je alespoň jedna skladem. Takto recept požaduje například „jakékoli obilí“ místo konkrétní pšenice. Která z nich se použije, nastavíte v okně správy v sekci „Výrobní linky“."/>
+        <text name="revamp_help_recipe_boostTitle"          text="Urychlovače"/>
+        <text name="revamp_help_recipe_boost"               text="Urychlovače jsou volitelné přísady navíc, které zvyšují výnos. Pokud dojdou, výroba pokračuje dál, jen s menším výnosem. Skupina urychlovačů ukazuje, jaký faktor právě působí, a recept zobrazuje kombinovaný účinek všech urychlovačů dohromady."/>
+        <text name="revamp_help_recipe_masterTitle"         text="Hlavní urychlovače"/>
+        <text name="revamp_help_recipe_master"              text="Hlavní urychlovač zrychluje celou výrobní linku, místo aby jen zvyšoval výnos: více se spotřebuje a více se vyrobí. Z několika hlavních urychlovačů působí vždy jen jeden a to, který to bude, nastavíte v okně správy stejně jako výběr ingrediencí."/>
+        <text name="revamp_help_weather_title"              text="Počasí a denní doba"/>
+        <text name="revamp_help_weather_intro"              text="Některé výrobní linky závisí na počasí nebo denní době. Pekárna má otevírací dobu, solární sušárna funguje jen při slunečním svitu, větrný mlýn závisí na větru. To, co pro linku platí, je uvedeno v receptu nad ingrediencemi, na každém řádku jedna podmínka."/>
+        <text name="revamp_help_weather_stopTitle"          text="Když se nic neděje"/>
+        <text name="revamp_help_weather_stop"               text="Když linka stojí, produkční menu místo stavu „běží“ uvede důvod: mimo otevírací dobu, nesprávné roční období, nesprávný měsíc nebo nedostatečné počasí. Takto zastavená linka nic nespotřebovává, nic nevyrábí a nestojí ani žádné provozní náklady. Tím se liší od linky, které chybí ingredience – ta zůstává zapnutá a pouze čeká na materiál."/>
+        <text name="revamp_help_weather_speedTitle"         text="Rychleji a pomaleji"/>
+        <text name="revamp_help_weather_speed"              text="Kvůli počasí se linka nezastaví, ale pracuje různou rychlostí. Jak silně ji počasí právě ovlivňuje, se zobrazuje v informačním poli vedle stavu, cyklů a nákladů. Některé linky mají základní zatížení a běží pomalu dál i za nejhoršího počasí."/>
+        <text name="revamp_help_weather_storageTitle"       text="Úložiště plněné počasím"/>
+        <text name="revamp_help_weather_storage"            text="Úložiště se může plnit nebo vyprazdňovat vlivem počasí i zcela bez výroby, například sud na dešťovou vodu. Funguje to i tehdy, když v daném místě není zapnutá žádná výroba."/>
+        <text name="revamp_help_manage_title"               text="Spravovat"/>
+        <text name="revamp_help_manage_intro"               text="Dialogové okno správy vypisuje veškeré zboží výrobního místa s přesným množstvím místo pouhých ukazatelů, rozdělené podle toho, zda jde o ingredienci, produkt nebo obojí."/>
+        <text name="revamp_help_manage_outputTitle"         text="Co se stane s produktem"/>
+        <text name="revamp_help_manage_output"              text="U každého produktu rozhodujete, co se s ním má stát: ponechat ho ve skladu, rovnou ho prodat, distribuovat do jiných výrobních míst nebo ho uskladnit a později vysypat jako palety či balíky."/>
+        <text name="revamp_help_manage_tradeTitle"          text="Nákup a prodej"/>
+        <text name="revamp_help_manage_trade"               text="Ingredience lze nakupovat a produkty prodávat přímo ve výrobním místě, aniž byste museli cokoli vozit. Nákup stojí více a prodej vynese méně než na trhu, takže pohodlí má svou cenu. Jednotlivé druhy zboží lze z této možnosti vyloučit."/>
+        <text name="revamp_help_manage_viewsTitle"          text="Další zobrazení"/>
+        <text name="revamp_help_manage_views"               text="Potvrzovací klávesa přepíná mezi zbožím, výrobními linkami a distribucí, a u výrob, které je přijímají, také mezi zvířaty. Ve výrobních linkách volíte, která ingredience se použije, pokud je jich na výběr více. V distribuci určujete, která výrobní místa dostanou vaše produkty a v jakém pořadí."/>
+        <text name="revamp_help_distribution_title"         text="Distribuce"/>
+        <text name="revamp_help_distribution_intro"         text="Když je produkt nastaven na distribuci, výrobní místo ho jednou za herní hodinu odesílá do vašich vlastních výrob, které ho potřebují jako ingredienci. Kdo a kolik ho dostane, se nastavuje v okně správy v zobrazení „Distribuce“."/>
+        <text name="revamp_help_distribution_levelsTitle"   text="Čtyři úrovně"/>
+        <text name="revamp_help_distribution_levels"        text="Mezerník přepíná úroveň každého odběratele. „Primární“ je zásobován jako první, „Sekundární“ dostane to, co primární cíle již nemohou pojmout, „Zbytek“ to, co zbude poté, a „Nikdy“ vůbec nic. Bez jakékoli změny je každý cíl nastaven na „Zbytek“, což je staví na stejnou úroveň."/>
+        <text name="revamp_help_distribution_splitTitle"    text="Jak se množství rozděluje"/>
+        <text name="revamp_help_distribution_split"         text="V rámci jedné úrovně dostane každý odběratel stejné množství. Pokud je v nastavení rozdělení přepnuto na „Podle poptávky“, jsou nejprve zásobovány podniky, kterým zásoby docházejí nejdříve, dokud nedoženou ostatní – nově postavený, ještě prázdný podnik se tak naplní mnohem rychleji. Cokoli zbude poté, se rozdělí všem v poměru k jejich spotřebě."/>
+        <text name="revamp_help_distribution_runningTitle"  text="Pouze pro zapnuté podniky"/>
+        <text name="revamp_help_distribution_running"       text="Zásobována je každá zapnutá výrobní linka, která zboží potřebuje jako ingredienci – včetně těch, které právě stojí kvůli otevírací době, ročnímu období nebo počasí, aby se nerozběhly bez zásob. Vypnutá linka nedostane nic. Seznam přesto zobrazuje všechny možné odběratele, včetně těch vypnutých."/>
+        <text name="revamp_help_distribution_limitTitle"    text="Limit"/>
+        <text name="revamp_help_distribution_limit"         text="Limit určuje úroveň zásob, do které je cíl zásobován. „Žádné“ dodávky zcela zastaví, „Plné“ zásobuje bez omezení. Tím zůstává prostor pro to, co si přivezete sami."/>
+        <text name="revamp_help_distribution_costsTitle"    text="Co stojí doručení"/>
+        <text name="revamp_help_distribution_costs"         text="Každé doručení stojí peníze v závislosti na množství a vzdálenosti a účtuje se příjemci. Seznam u každého cíle ukazuje, kolik to činí za hodinu; pomlčka znamená, že tento cíl při aktuálním nastavení nic nedostává. V přehledu financí se tyto náklady zobrazují jako samostatná položka „Náklady na doručení“."/>
+        <text name="revamp_help_spawn_title"                text="Vysypání zboží"/>
+        <text name="revamp_help_spawn_intro"                text="Uskladněné produkty lze kdykoli vyložit jako palety, balíky nebo kmeny stromů, místo abyste čekali, až je hra umístí sama."/>
+        <text name="revamp_help_spawn_howTitle"             text="Jak to funguje"/>
+        <text name="revamp_help_spawn_how"                  text="Vyberte zboží, poté balení a nakonec množství. Balíky jsou k dispozici jako kulaté nebo hranaté ve velikostech dostupných pro dané zboží a u kmenů stromů si zvolíte délku. Množství litrů na jednotku je vždy zobrazeno."/>
+        <text name="revamp_help_spawn_optionsTitle"         text="Barva fólie a vlastník"/>
+        <text name="revamp_help_spawn_options"              text="Balíky, které vyjedou zabalené, dostanou barvu fólie podle vašeho výběru. Ve hře více hráčů také určujete, které farmě má zboží patřit."/>
+        <text name="revamp_help_spawn_siloTitle"            text="Také u sil"/>
+        <text name="revamp_help_spawn_silo"                 text="Silo k tomu určené umí totéž. Tam se tato funkce spouští na vlastním spouštěči u budovy."/>
+        <text name="revamp_help_animals_title"              text="Doručení zvířat"/>
+        <text name="revamp_help_animals_intro"              text="Některé výroby přijímají jako ingredienci živá zvířata, například jatka. Mají u budovy vlastní spouštěč, ke kterému přijedete s přívěsem na dobytek."/>
+        <text name="revamp_help_animals_howTitle"           text="Jak to funguje"/>
+        <text name="revamp_help_animals_how"                text="Zajeďte s přívěsem ke spouštěči a zůstaňte ve vozidle. Poté vyberte skupinu zvířat z přívěsu a kolik jich chcete doručit. Pokud skupina není přijata, důvod se zobrazí na místě, kde by jinak bylo číslo."/>
+        <text name="revamp_help_animals_amountTitle"        text="Jakou hodnotu má zvíře"/>
+        <text name="revamp_help_animals_amount"             text="Množství závisí na druhu zvířete, jeho věku a zdraví: starší a zdravější zvířata mají vyšší hodnotu. Která zvířata výroba přijímá a jakou mají hodnotu, je uvedeno v okně správy v sekci „Zvířata“."/>
+        <text name="revamp_help_settings_title"             text="Nastavení"/>
+        <text name="revamp_help_settings_globalTitle"       text="Pro celou uloženou hru"/>
+        <text name="revamp_help_settings_global"            text="V nastavení v sekci Hra najdete oddíl „Production Revamp“. Zde může správce vypnout jednotlivé funkce pro všechny a nastavit, kdo smí nakupovat a prodávat, kolik stojí distribuce a kolik vynáší prodej na místě. Vše, co je vypnuté, zmizí také z ovládacích prvků."/>
+        <text name="revamp_help_settings_displayTitle"      text="Pouze pro vás"/>
+        <text name="revamp_help_settings_display"           text="V sekci Obecné se nachází také „Production Revamp: Zobrazení“. Tyto přepínače ovlivňují pouze vaši vlastní obrazovku, nemění nic na samotné hře a nevyžadují práva správce."/>
+        <text name="revamp_help_settings_keep"              text="Při vypnutí funkce se nic neztratí: distribuční cíle, uskladněné zboží i zvolené režimy zůstávají uloženy a znovu se uplatní, jakmile přepínač opět zapnete."/>
+    </texts>
+</l10n>
